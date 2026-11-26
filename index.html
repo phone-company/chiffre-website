@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Chiffre – verschlüsselte Notizen mit Ablaufdatum</title>
+<meta name="description" content="Notizapp für Android: verschlüsselt, mit Ablaufdatum und Erinnerungen, ohne Konto und ohne Internetzugriff.">
+<link rel="canonical" href="https://chiffre.me/">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<div class="top">
+<header class="wrap bar"><a class="brand" href="index.html"><img src="assets/icon.svg" width="38" height="38" alt="">Chiffre</a>
+<nav aria-label="Seite"><a href="#funktionen">Funktionen</a><a href="#sicherheit">Sicherheit</a><a href="#installieren">Installieren</a></nav></header>
+<div class="wrap hero" id="inhalt">
+<div>
+<h1>Notizen, die wissen, wann sie fertig sind</h1>
+<p>Chiffre gibt deinen Notizen ein Ablaufdatum und verschlüsselt sie auf deinem Handy. So sammelt sich nicht an, was längst erledigt ist.</p>
+<a class="button" href="https://github.com/phone-company/chiffre/releases/latest">APK von GitHub laden</a>
+<p class="meta">Kostenlos, für Android 8.0 oder neuer.</p>
+</div>
+<div class="demo">
+<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><path d="M50.00 16.00 A34 34 0 0 1 59.94 17.49" opacity="1.00"/><path d="M65.80 19.89 A34 34 0 0 1 73.91 25.83" opacity="0.94"/><path d="M77.98 30.69 A34 34 0 0 1 82.41 39.71" opacity="0.87"/><path d="M83.75 45.90 A34 34 0 0 1 83.48 55.95" opacity="0.80"/><path d="M81.79 62.06 A34 34 0 0 1 76.88 70.82" opacity="0.74"/><path d="M72.55 75.45 A34 34 0 0 1 64.12 80.93" opacity="0.68"/><path d="M58.14 83.01 A34 34 0 0 1 48.13 83.95" opacity="0.61"/><path d="M41.86 83.01 A34 34 0 0 1 32.57 79.19" opacity="0.54"/><path d="M27.45 75.45 A34 34 0 0 1 21.00 67.75" opacity="0.48"/><path d="M18.21 62.06 A34 34 0 0 1 16.07 52.24" opacity="0.42"/><path d="M16.25 45.90 A34 34 0 0 1 18.92 36.21" opacity="0.35"/><path d="M22.02 30.69 A34 34 0 0 1 28.89 23.35" opacity="0.28"/><path d="M34.20 19.89 A34 34 0 0 1 43.69 16.59" opacity="0.22"/><circle cx="50" cy="50" r="5"/></svg>
+<p class="note">Paket abholen</p>
+<div class="control" hidden>
+<output for="tage" aria-live="polite"></output>
+<label for="tage">Ausprobieren: eine Woche vergehen lassen</label>
+<input id="tage" type="range" min="0" max="7" step="1" value="2">
+<div class="choice" hidden><button type="button" data-keep>Behalten</button><button type="button" data-delete>Löschen</button></div>
+</div>
+</div>
+</div>
+</div>
+
+<main class="wrap">
+<section class="split">
+<div>
+<h2>Für alle, denen im Alltag etwas entgleitet</h2>
+<p>Du vergisst Termine, brauchst viele Notizen und räumst sie selten auf? Dafür ist Chiffre gemacht, auch mit Blick auf neurodivergente Menschen.</p>
+<p>Läuft eine Notiz ab, fragt die App, ob sie bleiben oder gelöscht werden soll. Pro Notiz kannst du auch festlegen, dass sie ohne Nachfrage verschwindet, und zwar beim nächsten Entsperren nach dem Ablauf. Notizen ohne Ablauf gibt es ebenfalls.</p>
+</div>
+<div class="phones">
+<img src="assets/notizen.png" width="540" height="1200" alt="Notizliste in Chiffre, oben eine bald ablaufende Notiz">
+<img src="assets/checkliste.png" width="540" height="1200" alt="Geöffnete Einkaufsliste mit runden Kästchen und Ablaufanzeige">
+</div>
+</section>
+
+<section id="funktionen">
+<h2>Was Chiffre kann</h2>
+<ul class="features">
+<li><h3>Erinnern, bis du reagierst</h3><p>Einmalig oder wiederholt. Die Meldung verrät keinen Inhalt und lässt sich verschieben oder als erledigt abhaken. Auf Wunsch klingelt sie wie ein Wecker.</p></li>
+<li><h3>Zeit beim Schreiben erkennen</h3><p>Schreibst du „morgen 10 Uhr“, schlägt Chiffre die passende Erinnerung vor. Das geschieht nur auf deinem Gerät.</p></li>
+<li><h3>Das Wichtigste zuerst</h3><p>Die Fokus-Ansicht zeigt höchstens vier Karten: Fälliges, Abgelaufenes, Anstehendes und Angeheftetes. Alle Notizen sind einen Tipp entfernt.</p></li>
+<li><h3>Listen, Bilder, Zeichnungen</h3><p>Checklisten mit Unterpunkten, Fotos, Skizzen mit dem Finger, Farben, Etiketten und Suche.</p></li>
+<li><h3>Einfach anfangen</h3><p>Neue Tresore starten mit wenigen Funktionen. Mehr schaltest du in den Einstellungen unter „Erweitert“ dazu.</p></li>
+<li><h3>Deine Daten mitnehmen</h3><p>Sicherst du als Datei, bleibt alles verschlüsselt. Unter „Erweitert“ gibt es zusätzlich einen unverschlüsselten Export des Textes als Markdown.</p></li>
+</ul>
+</section>
+
+<section id="sicherheit">
+<div class="panel">
+<h2>Was geschützt ist und was nicht</h2>
+<div class="cols">
+<div><h3>Das macht Chiffre</h3><ul>
+<li>Verschlüsselt mit AES-256-GCM, der Schlüssel entsteht per Argon2id aus deinem Passwort.</li>
+<li>Die Android-App hat keine Internet-Berechtigung.</li>
+<li>Kein Konto, keine Cloud, keine Werbung, keine Analyse.</li>
+<li>Screenshots und die App-Vorschau sind gesperrt.</li>
+<li>Auf Wunsch entsperrst du per Fingerabdruck.</li>
+</ul></div>
+<div class="limits"><h3>Das solltest du wissen</h3><ul>
+<li>Chiffre wurde nicht unabhängig geprüft.</li>
+<li>Ein vergessenes Passwort lässt sich nicht zurücksetzen. Lege Sicherungen an.</li>
+<li>Ein schwaches Passwort bleibt angreifbar.</li>
+<li>Gegen Schadsoftware auf dem entsperrten Gerät und gegen Zwang zum Entsperren schützt die App nicht verlässlich.</li>
+<li>Wählst du „Ohne Passwort“, kann jeder mit deinem entsperrten Handy mitlesen.</li>
+<li>Erinnerungs- und Ablaufzeiten können unverschlüsselt gespeichert sein, nie der Notiztext.</li>
+<li>Ablaufen ist kein forensisch sicheres Löschen.</li>
+</ul></div>
+</div>
+<p class="after">Alle Einzelheiten stehen in der <a href="https://github.com/phone-company/chiffre/blob/main/docs/SECURITY-DESIGN.de.md">Sicherheitsbeschreibung</a>. Eine Schwachstelle gefunden? Schreib an <a href="mailto:chiffre@tuta.com">chiffre@tuta.com</a>.</p>
+</div>
+</section>
+
+<section id="installieren">
+<h2>Installieren</h2>
+<ol class="steps">
+<li>Lade die APK aus den <a href="https://github.com/phone-company/chiffre/releases/latest">GitHub-Releases</a> herunter.</li>
+<li>Prüfe den Fingerabdruck des Signaturzertifikats, zum Beispiel am Computer mit <em>apksigner verify --print-certs</em>.</li>
+<li>Öffne die Datei auf deinem Handy und erlaube die Installation.</li>
+</ol>
+<p>SHA-256-Fingerabdruck des Zertifikats:</p>
+<code>30:<wbr>62:<wbr>23:<wbr>26:<wbr>8B:<wbr>B1:<wbr>1A:<wbr>DF:<wbr>8F:<wbr>1C:<wbr>16:<wbr>6B:<wbr>C1:<wbr>CD:<wbr>DB:<wbr>27:<wbr>3B:<wbr>54:<wbr>4E:<wbr>F8:<wbr>75:<wbr>18:<wbr>8A:<wbr>BC:<wbr>DA:<wbr>EB:<wbr>30:<wbr>9D:<wbr>ED:<wbr>7A:<wbr>FC:<wbr>F9</code>
+<p class="after">Automatische Hinweise auf Updates bekommst du mit <a href="https://github.com/ImranR98/Obtainium">Obtainium</a>: dort „App hinzufügen“ wählen und <em>https://github.com/phone-company/chiffre</em> eintragen.</p>
+</section>
+</main>
+<footer><div class="wrap">
+<span>Chiffre ist ein Ein-Personen-Projekt unter MIT-Lizenz.</span>
+<nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="https://github.com/phone-company/chiffre">GitHub</a></nav>
+</div></footer>
+<script src="demo.js" defer></script>
+</body>
+</html>
