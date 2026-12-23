@@ -76,8 +76,10 @@ mark { background: #ffd54a; color: #221a00; padding: 0 .25em; border-radius: 4px
   .hero, .split, .cols, .features { grid-template-columns: 1fr; }
   .hero { gap: 2rem; padding: 1.5rem 0 3rem; }
   section { padding-top: 3.5rem; }
-  .phones { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .5rem; }
-  .phones img { flex: none; width: 62%; max-width: 15rem; scroll-snap-align: center; }
+}
+@media (max-width: 36rem) {
+  .phones img { width: calc(50% - .375rem); max-width: 15rem; }
+  .phones img:nth-child(3) { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 .after { margin-top: 1.5rem; }
