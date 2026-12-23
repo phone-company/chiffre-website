@@ -50,8 +50,10 @@ p { margin: 0 0 1em; max-width: 62ch; }
 section { padding: 4.5rem 0 0; scroll-margin-top: 1rem; }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
 .phones { display: flex; gap: 1rem; justify-content: center; }
-.phones img { width: calc(50% - .5rem); max-width: 15rem; border-radius: 22px; border: 6px solid var(--night); }
-.phones img + img { margin-top: 2.5rem; }
+.phones { gap: .75rem; }
+.phones img { width: calc((100% - 1.5rem) / 3); max-width: 13rem; min-width: 0; height: auto; border-radius: 18px; border: 5px solid var(--night); }
+.phones img:nth-child(2) { margin-top: 2.5rem; }
+.phones img:nth-child(3) { margin-top: 1.25rem; }
 .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 3rem; padding: 0; margin: 1.5rem 0 0; list-style: none; }
 .features li { border-top: 2px solid var(--line); padding: 1.25rem 0 .5rem; }
 .features p { color: var(--soft); }
@@ -76,6 +78,8 @@ mark { background: #ffd54a; color: #221a00; padding: 0 .25em; border-radius: 4px
   .hero, .split, .cols, .features { grid-template-columns: 1fr; }
   .hero { gap: 2rem; padding: 1.5rem 0 3rem; }
   section { padding-top: 3.5rem; }
+  .phones { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .5rem; }
+  .phones img, .phones img:nth-child(2), .phones img:nth-child(3) { flex: none; width: 62%; max-width: 15rem; margin-top: 0; scroll-snap-align: center; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 .after { margin-top: 1.5rem; }
