@@ -114,7 +114,7 @@ code { overflow-wrap: normal; word-break: normal; }
 .figs { display: flex; gap: 1rem; }
 .figs img { width: 12.5rem; }
 figcaption { font-size: .9rem; color: var(--soft); margin-top: .5rem; }
-.note { background: var(--card); border-left: 4px solid var(--warn); border-radius: 0 12px 12px 0; padding: .8rem 1rem; }
+.guide .note { background: var(--card); border-left: 4px solid var(--warn); border-radius: 0 12px 12px 0; padding: .8rem 1rem; }
 .faq details { background: var(--card); border-radius: 16px; padding: 1rem 1.25rem; margin-bottom: .75rem; }
 .faq summary { font-weight: 700; cursor: pointer; }
 .faq details p { margin: .75rem 0 0; color: var(--soft); }
