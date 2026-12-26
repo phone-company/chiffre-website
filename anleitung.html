@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Anleitung – Chiffre</title>
+<meta name="description" content="Schritt für Schritt erklärt: Tresor anlegen, Notizen schreiben, Ablauf und Erinnerungen, Sichern, Sicherheit. Für Chiffre 1.47.">
+<link rel="canonical" href="https://chiffre.me/anleitung.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=1.47.0">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<div class="top"><header class="wrap bar"><a class="brand" href="index.html"><img src="assets/icon.svg" width="38" height="38" alt="">Chiffre</a>
+<nav aria-label="Seite"><a href="index.html">Startseite</a><a href="#inhalt">Inhalt</a><a href="index.html#installieren">Installieren</a></nav></header></div>
+
+<main class="wrap guide" id="inhalt">
+<h1>Anleitung</h1>
+<p class="lead">So nutzt du Chiffre im Alltag, Schritt für Schritt. Die Bilder zeigen die App mit Beispielnotizen. Diese Anleitung gilt für Version 1.47.</p>
+
+<nav class="toc panel" aria-label="Inhalt der Anleitung">
+<h2>Inhalt</h2>
+<ol>
+<li><a href="#start">Installieren und Tresor anlegen</a></li>
+<li><a href="#entsperren">Entsperren: Passwort, Fingerabdruck, Code</a></li>
+<li><a href="#schreiben">Notizen schreiben</a></li>
+<li><a href="#ablauf">Ablauf: wann eine Notiz fertig ist</a></li>
+<li><a href="#erinnern">Erinnerungen</a></li>
+<li><a href="#finden">Notizen finden und ordnen</a></li>
+<li><a href="#notiz">Eine Notiz öffnen und bearbeiten</a></li>
+<li><a href="#einstellungen">Einstellungen: Einfach und Erweitert</a></li>
+<li><a href="#sichern">Sichern und wiederherstellen</a></li>
+<li><a href="#qr">Eine Notiz per QR-Code weitergeben</a></li>
+<li><a href="#etiketten">Etiketten verwalten</a></li>
+<li><a href="#sicherheit">Sicherheit im Alltag</a></li>
+<li><a href="#fragen">Häufige Fragen</a></li>
+</ol>
+</nav>
+
+<section id="start">
+<h2>1. Installieren und Tresor anlegen</h2>
+<div class="step">
+<div>
+<p>Lade die APK von der <a href="https://github.com/phone-company/chiffre/releases">Release-Seite auf GitHub</a> und öffne sie auf deinem Handy. Android fragt einmal, ob du Apps aus dieser Quelle installieren möchtest. Wie du die Datei vorher prüfst, steht auf der <a href="index.html#installieren">Startseite</a>.</p>
+<p>Beim ersten Start legst du deinen <strong>Tresor</strong> an. Darin liegen alle Notizen, verschlüsselt mit deinem Passwort.</p>
+<ol class="steps">
+<li>Gib ein Passwort mit mindestens 12 Zeichen ein. Am sichersten sind fünf bis sechs zufällige Wörter. Tippe auf <em>Passphrase vorschlagen</em>, dann würfelt Chiffre welche für dich.</li>
+<li>Wiederhole das Passwort im zweiten Feld.</li>
+<li>Tippe auf <em>Tresor anlegen</em>.</li>
+</ol>
+<p class="note">Wichtig: Ein vergessenes Passwort lässt sich nicht zurücksetzen, auch nicht vom Entwickler. Schreib es auf Papier und bewahre es sicher auf.</p>
+</div>
+<figure><img src="assets/anleitung/01-einrichten.webp" width="540" height="1200" alt="Bildschirm Tresor einrichten mit Feldern für Passwort und Wiederholung und dem Knopf Passphrase vorschlagen" loading="lazy"><figcaption>Tresor einrichten</figcaption></figure>
+</div>
+</section>
+
+<section id="entsperren">
+<h2>2. Entsperren: Passwort, Fingerabdruck, Code</h2>
+<div class="step">
+<div>
+<p>Wenn du Chiffre öffnest oder eine Weile nicht benutzt hast, ist der Tresor gesperrt. Gib dein Passwort ein und tippe auf <em>Entsperren</em>.</p>
+<p><strong>Mit Fingerabdruck:</strong> In den Einstellungen unter <em>Sicherheit</em> schaltest du <em>Fingerabdruck nutzen</em> ein. Danach fragt Chiffre beim Öffnen von selbst nach dem Finger. Dein Passwort brauchst du trotzdem ab und zu: Chiffre fragt es in einem einstellbaren Abstand ab, damit du es nicht vergisst.</p>
+<p><strong>Wann Chiffre sperrt:</strong> Unter <em>Sicherheit → Automatisch sperren</em> wählst du, ob Chiffre sofort beim Verlassen sperrt oder nach 1 oder 5 Minuten. Mit dem Schloss oben in der Notizliste sperrst du jederzeit von Hand.</p>
+</div>
+<figure><img src="assets/anleitung/02-sperre.webp" width="540" height="1200" alt="Sperrbildschirm mit Ring, Passwortfeld, Knopf Entsperren und Knopf Mit Fingerabdruck entsperren" loading="lazy"><figcaption>Sperrbildschirm</figcaption></figure>
+</div>
+<div class="step">
+<div>
+<h3>Code nach dem Fingerabdruck</h3>
+<p>Unter <em>Erweitert</em> kannst du zusätzlich einen Zahlencode festlegen (<em>Sicherheit → Code nach Fingerabdruck</em>). Dann reicht der Finger allein nicht: Danach tippst du noch den Code ein. Das schützt, falls jemand deinen Finger an das Handy hält.</p>
+<p>Den Code tippst du auf Chiffres eigenen Tasten, nie über die Tastatur von Android. So läuft er nicht durch eine Tastatur-App. Auf Wunsch sind die Ziffern bei jeder Eingabe neu gemischt (<em>Code-Tastenfeld mischen</em>). Dann verraten Fingerbewegungen, die jemand von außen sieht oder filmt, deinen Code nicht.</p>
+<p>Verlässt du Chiffre mitten in der Eingabe, verfällt der erkannte Fingerabdruck. Beim Zurückkommen fragt Chiffre wieder nach Finger und Code.</p>
+</div>
+<figure><img src="assets/anleitung/03-code.webp" width="540" height="1200" alt="Code-Eingabe nach dem Fingerabdruck mit gemischtem Zifferntastenfeld, Löschen links unten und OK rechts unten" loading="lazy"><figcaption>Gemischtes Code-Tastenfeld</figcaption></figure>
+</div>
+</section>
+
+<section id="schreiben">
+<h2>3. Notizen schreiben</h2>
+<div class="step">
+<div>
+<p>Auf der Seite <em>Schreiben</em> tippst du einfach los. Oben kannst du einen Titel vergeben, er ist freiwillig. Mit <em>Speichern</em> oben rechts landet die Notiz in deiner Liste.</p>
+<ul>
+<li><strong>Zeit erkennen:</strong> Schreibst du etwa „morgen 10 Uhr“, schlägt Chiffre unten eine passende Erinnerung vor. Ein Tipp übernimmt sie.</li>
+<li><strong>Etiketten:</strong> Ein Wort mit Raute, etwa <em>#einkauf</em>, ordnet die Notiz zu. Beim Tippen von # schlägt Chiffre deine Etiketten vor.</li>
+<li><strong>Checkliste:</strong> Der Knopf mit den Häkchen unten macht aus Zeilen abhakbare Punkte.</li>
+<li><strong>Rückgängig und Wiederholen:</strong> die beiden Pfeile in der unteren Leiste.</li>
+</ul>
+<p>Angefangener Text geht nicht verloren: Sperrt sich Chiffre mitten im Schreiben, bleibt er als verschlüsselter Entwurf erhalten.</p>
+</div>
+<figure><img src="assets/anleitung/04-schreiben.webp" width="540" height="1200" alt="Schreiben-Seite mit dem Text Morgen 10 Uhr Tierarzt anrufen und dem Vorschlag Erinnern: morgen, 10:00" loading="lazy"><figcaption>Chiffre erkennt die Zeit</figcaption></figure>
+</div>
+<div class="step">
+<div>
+<h3>Bilder, Fotos, Zeichnungen und mehr</h3>
+<p>Über das Plus unten links hängst du an:</p>
+<ul>
+<li><strong>Bild</strong> aus deiner Galerie oder <strong>Foto</strong> direkt mit der Kamera,</li>
+<li>eine <strong>Zeichnung</strong> mit dem Finger,</li>
+<li>unter <em>Erweitert</em> auch eine <strong>PDF-Datei</strong>, einen <strong>Verweis</strong> auf eine andere Notiz und eine <strong>QR-Notiz</strong>.</li>
+</ul>
+<p>Bilder verlieren dabei Angaben wie den Aufnahmeort und werden verschlüsselt gespeichert. Auch aus anderen Apps kannst du Text, Links, Bilder und PDFs über das Teilen-Menü an Chiffre schicken.</p>
+</div>
+<figure><img src="assets/anleitung/20-hinzufuegen.webp" width="540" height="1200" alt="Menü Hinzufügen mit Bild, Foto, Zeichnen, Notiz verlinken und QR-Notiz öffnen" loading="lazy"><figcaption>Das Plus-Menü</figcaption></figure>
+</div>
+</section>
+
+<section id="ablauf">
+<h2>4. Ablauf: wann eine Notiz fertig ist</h2>
+<div class="step">
+<div>
+<p>Jede Notiz bekommt ein <strong>Ablaufdatum</strong>, wenn du willst. So sammelt sich nicht an, was längst erledigt ist. Auf der Schreiben-Seite tippst du auf <em>Läuft in … ab</em> und wählst:</p>
+<ul>
+<li>eine Dauer von 1 Stunde bis 3 Monate,</li>
+<li><em>Eigene Zeit</em> mit Datum und Uhrzeit,</li>
+<li>oder <em>Ohne Ablauf</em> für Notizen, die bleiben sollen.</li>
+</ul>
+<p>Der kleine Ring auf jeder Karte zeigt, wie viel Zeit noch bleibt.</p>
+<p><strong>Nach Ablauf automatisch löschen:</strong> Normalerweise fragt Chiffre nach dem Ablauf, ob die Notiz bleiben oder weg soll. Schaltest du diesen Schalter ein, verschwindet sie ohne Nachfrage, sobald Chiffre nach dem Ablauf entsperrt wird. Vorher kommt auf Wunsch eine Vorwarnung.</p>
+<p><strong>Nach dem Lesen löschen</strong> (nur in Erweitert): Wähle <em>Nach dem Schließen</em>, dann wird die Notiz gelöscht, sobald sie nach dem ersten Öffnen geschlossen wird. Oder <em>Nach 1 Stunde</em>, dann eine Stunde nach dem ersten Öffnen. Bevor so eine Notiz zum ersten Mal aufgeht, fragt Chiffre noch einmal nach.</p>
+</div>
+<figure><img src="assets/anleitung/21-schreiben-ablauf.webp" width="540" height="1200" alt="Fenster Ablauf ändern mit Dauern von 1 Stunde bis 3 Monate, Eigene Zeit, Ohne Ablauf, Schalter für automatisches Löschen und Auswahl Nach dem Lesen löschen" loading="lazy"><figcaption>Ablauf wählen</figcaption></figure>
+</div>
+<div class="step">
+<div>
+<h3>Wenn eine Notiz abgelaufen ist</h3>
+<p>Abgelaufene Notizen stehen ganz oben unter <em>Abgelaufen</em>. Du entscheidest mit einem Tipp:</p>
+<ul>
+<li><em>+7 Tage</em> oder <em>+30 Tage</em> verlängert sie,</li>
+<li><em>Löschen</em> entfernt sie. Kurz danach kannst du das noch rückgängig machen.</li>
+</ul>
+<p>Darunter folgt <em>Läuft bald ab</em> mit allem, was in den nächsten 24 Stunden fällig wird.</p>
+<p class="note">Gesperrte Notizen (Schloss) löschen sich nie von selbst. Nach dem Ablauf fragt Chiffre nur.</p>
+</div>
+<figure><img src="assets/anleitung/05-liste.webp" width="540" height="1200" alt="Notizliste mit einer abgelaufenen Notiz und den Knöpfen +7 Tage, +30 Tage und Löschen, darunter eine bald ablaufende Notiz" loading="lazy"><figcaption>Abgelaufen und bald fällig</figcaption></figure>
+</div>
+</section>
+
+<section id="erinnern">
+<h2>5. Erinnerungen</h2>
+<div class="step">
+<div>
+<p>Tippe in einer Notiz oder auf der Schreiben-Seite auf die <strong>Glocke</strong>. Wähle eine Schnellwahl wie <em>In 1 Stunde</em>, <em>Morgen früh</em> oder <em>Nächste Woche</em>, oder unter <em>Eigene Zeit</em> Datum und Uhrzeit.</p>
+<p>Darunter legst du eine <strong>Wiederholung</strong> fest: täglich, wöchentlich, monatlich, jährlich oder einen eigenen Abstand, etwa alle zwei Wochen für die Mülltonne.</p>
+<p>Zur Zeit kommt eine <strong>Benachrichtigung</strong>. Sie verrät keinen Inhalt, nur „Erinnerung an eine Notiz“. Direkt in der Meldung kannst du sie auf <em>In 15 Min.</em> oder <em>Morgen früh</em> verschieben oder als <em>Erledigt</em> abhaken.</p>
+</div>
+<figure><img src="assets/anleitung/11-erinnerung.webp" width="540" height="1200" alt="Fenster Erinnern am mit Schnellwahl, eigener Zeit und Wiederholung" loading="lazy"><figcaption>Erinnerung setzen</figcaption></figure>
+</div>
+<div class="step">
+<div>
+<h3>Benachrichtigungen einstellen</h3>
+<p>In den Einstellungen unter <em>Benachrichtigungen</em>:</p>
+<ul>
+<li><strong>Benachrichtigungen:</strong> der Hauptschalter. Android fragt beim ersten Einschalten, ob Chiffre Meldungen zeigen darf.</li>
+<li><strong>Wie ein Wecker:</strong> Die Erinnerung klingelt auch im Vibrationsmodus und wiederholt sich, bis du reagierst. „Nicht stören“ gilt weiter, außer du erlaubst dort Wecker.</li>
+<li><strong>Morgen-Überblick:</strong> eine kurze Meldung zur gewählten Uhrzeit, etwa „Heute: 2 Erinnerungen“. Die Wochentage wählst du wie beim Wecker. Inhalte stehen nicht darin.</li>
+<li><strong>Vorwarnung vor dem Löschen</strong> (Erweitert): wie lange vorher Chiffre warnt, bevor eine Notiz automatisch gelöscht wird.</li>
+</ul>
+</div>
+<figure><img src="assets/anleitung/16-benachrichtigungen.webp" width="540" height="1200" alt="Einstellungen Benachrichtigungen mit Hauptschalter, Wie ein Wecker, Morgen-Überblick und Vorwarnung" loading="lazy"><figcaption>Benachrichtigungen</figcaption></figure>
+</div>
+</section>
+
+<section id="finden">
+<h2>6. Notizen finden und ordnen</h2>
+<div class="step">
+<div>
+<p>Auf der Seite <em>Notizen</em> siehst du alles auf einen Blick. Ganz oben durchsuchst du alle Notizen, darunter filterst du mit einem Tipp nach einem <strong>Etikett</strong>. Mit <em>Alle</em> hebst du den Filter wieder auf.</p>
+<p><strong>Anheften:</strong> Mit der Nadel bleibt eine Notiz oben. <strong>Erledigt:</strong> Der Kreis unten rechts auf einer Karte hakt sie ab, sie rutscht dann nach unten.</p>
+</div>
+<figure><img src="assets/anleitung/12-etikett-filter.webp" width="540" height="1200" alt="Notizliste gefiltert nach dem Etikett #einkauf, zu sehen ist nur die Einkaufsliste" loading="lazy"><figcaption>Nach Etikett filtern</figcaption></figure>
+</div>
+<div class="step">
+<div>
+<h3>Ansichten</h3>
+<p>Unter <em>Einstellungen → Notizenliste → Ansicht</em> wählst du:</p>
+<ul>
+<li><strong>Liste:</strong> eine Karte unter der anderen,</li>
+<li><strong>Kacheln:</strong> zwei Spalten, jede Karte so hoch wie ihr Inhalt,</li>
+<li><strong>Kompakt:</strong> nur die Titel, für viele Notizen,</li>
+<li><strong>Fokus:</strong> höchstens vier Karten mit dem Wichtigsten: Fälliges, Abgelaufenes, Anstehendes und Angeheftetes. Alle Notizen sind einen Tipp entfernt.</li>
+</ul>
+<p>Dort legst du auch fest, welche Seite Chiffre beim Öffnen zeigt: <em>Schreiben</em> oder <em>Notizen</em>.</p>
+</div>
+<div class="figs">
+<figure><img src="assets/anleitung/06-kacheln.webp" width="540" height="1200" alt="Kachelansicht in zwei Spalten" loading="lazy"><figcaption>Kacheln</figcaption></figure>
+<figure><img src="assets/anleitung/07-fokus.webp" width="540" height="1200" alt="Fokus-Ansicht mit höchstens vier Karten und dem Umschalter Im Fokus / Alle Notizen" loading="lazy"><figcaption>Fokus</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="notiz">
+<h2>7. Eine Notiz öffnen und bearbeiten</h2>
+<div class="step">
+<div>
+<p>Ein Tipp auf eine Karte öffnet die Notiz. In einer Checkliste hakst du Punkte direkt ab, erledigte rutschen nach unten. Mit dem <strong>Stift</strong> unten bearbeitest du sie, mit <em>← Notizen</em> oben links oder der Zurück-Geste geht es zur Liste.</p>
+<p>Ob ein Tipp gleich bearbeitet oder erst zum Lesen öffnet, stellst du unter <em>Notizenliste → Beim Antippen einer Notiz</em> ein (Erweitert).</p>
+</div>
+<figure><img src="assets/anleitung/08-checkliste.webp" width="540" height="1200" alt="Geöffnete gelbe Einkaufsliste mit runden Kästchen, zwei Punkte erledigt" loading="lazy"><figcaption>Geöffnete Checkliste</figcaption></figure>
+</div>
+<div class="step">
+<div>
+<h3>Das Menü einer Notiz</h3>
+<p>Die drei Punkte unten rechts öffnen alles, was du mit einer Notiz machen kannst, unter anderem:</p>
+<ul>
+<li><strong>Ablauf ändern</strong> und <strong>Farbe ändern</strong>,</li>
+<li>bei Checklisten <strong>Alle abhaken</strong>, <strong>Alle Haken entfernen</strong> (praktisch für wiederkehrende Listen) und <strong>Erledigte Punkte löschen</strong>,</li>
+<li><strong>Kopieren:</strong> Die Zwischenablage wird nach 30 Sekunden wieder geleert,</li>
+<li><strong>Notiz sperren:</strong> schützt vor versehentlichem Ändern und Löschen,</li>
+<li>unter <em>Erweitert</em> außerdem <strong>In Notiz suchen</strong>, <strong>Als QR-Code teilen</strong> und frühere Fassungen einer Notiz.</li>
+</ul>
+</div>
+<figure><img src="assets/anleitung/09-notizmenue.webp" width="540" height="1200" alt="Menü einer Notiz mit Bearbeiten, Ablauf ändern, Farbe ändern, Checklisten-Aktionen, Kopieren, Als QR-Code teilen und Notiz sperren" loading="lazy"><figcaption>Menü einer Notiz</figcaption></figure>
+</div>
+</section>
+
+<section id="einstellungen">
+<h2>8. Einstellungen: Einfach und Erweitert</h2>
+<div class="step">
+<div>
+<p>Die Einstellungen öffnest du mit den drei Strichen oben rechts in der Notizliste. Ganz oben steht der <strong>Funktionsumfang</strong>:</p>
+<ul>
+<li><strong>Einfach</strong> zeigt nur das Nötige, ohne Ablenkung. Neue Tresore starten so.</li>
+<li><strong>Erweitert</strong> schaltet zusätzliche Werkzeuge dazu, zum Beispiel PDFs, Verweise zwischen Notizen, QR-Notizen, Etiketten verwalten, Farbschemata, den Code nach dem Fingerabdruck und den Notfall-Bereich.</li>
+</ul>
+<p>Beim Wechsel auf Erweitert fragt Chiffre einmal kurz nach. Zurück zu Einfach geht jederzeit ohne Rückfrage, dabei geht nichts verloren.</p>
+</div>
+<div class="figs">
+<figure><img src="assets/anleitung/13-einstellungen.webp" width="540" height="1200" alt="Übersicht der Einstellungen mit Funktionsumfang Einfach und Erweitert und den Bereichen Anzeige, Schutz, Hinweise und Info" loading="lazy"><figcaption>Einstellungen</figcaption></figure>
+<figure><img src="assets/anleitung/19-erweitert.webp" width="540" height="1200" alt="Rückfrage Erweitert einschalten mit Abbrechen und Einschalten" loading="lazy"><figcaption>Erweitert einschalten</figcaption></figure>
+</div>
+</div>
+<div class="step">
+<div>
+<h3>Sicherheit</h3>
+<p>Hier stellst du ein, wann Chiffre sperrt, ob du per Fingerabdruck entsperrst und ob ein Code dazukommt. Unter <em>Passwort</em> änderst du es oder legst fest, wie oft Chiffre trotz Fingerabdruck danach fragt.</p>
+<p>Im Bereich <strong>Notfall</strong> (Erweitert) gibt es zwei Schutzfunktionen für den Ernstfall:</p>
+<ul>
+<li><strong>Zerstörungscode:</strong> ein zweiter Code, der den Tresor sofort und ohne Rückfrage löscht, wenn du ihn statt deines Codes eingibst.</li>
+<li><strong>Löschen nach Fehlversuchen:</strong> Nach einer gewählten Zahl falscher Passwörter in Folge löscht Chiffre den Tresor.</li>
+</ul>
+<p class="note">Beides trifft auch dich, wenn du dich vertippst. Ohne Sicherung sind die Notizen dann weg.</p>
+</div>
+<figure><img src="assets/anleitung/14-sicherheit.webp" width="540" height="1200" alt="Einstellungen Sicherheit mit Automatisch sperren, Fingerabdruck nutzen, Code nach Fingerabdruck, Passwort abfragen, Passwort ändern und Notfall" loading="lazy"><figcaption>Sicherheit</figcaption></figure>
+</div>
+</section>
+
+<section id="sichern">
+<h2>9. Sichern und wiederherstellen</h2>
+<div class="step">
+<div>
+<p>Deine Notizen liegen nur auf deinem Handy. Geht es verloren oder kaputt, hilft nur eine <strong>Sicherung</strong>. In den Einstellungen unter <em>Sicherung</em>:</p>
+<ul>
+<li><strong>Als Datei sichern:</strong> Chiffre speichert eine verschlüsselte Datei, etwa auf einem USB-Stick oder in deinem Download-Ordner. Öffnen lässt sie sich nur mit deinem Passwort.</li>
+<li><strong>Ans Sichern erinnern:</strong> Chiffre erinnert dich, wenn es wieder Zeit für eine Sicherung ist.</li>
+<li><strong>Sicherungsordner</strong> (Erweitert): Chiffre schreibt die Sicherung automatisch in einen Ordner deiner Wahl, auf Wunsch bei jedem Sperren, aber nur, wenn sich etwas geändert hat.</li>
+</ul>
+<p>Bewahre mindestens eine Sicherung außerhalb des Handys auf.</p>
+</div>
+<figure><img src="assets/anleitung/15-sicherung.webp" width="540" height="1200" alt="Einstellungen Sicherung mit Als Datei sichern, Ans Sichern erinnern und Aus einer Sicherung hinzufügen" loading="lazy"><figcaption>Sicherung</figcaption></figure>
+</div>
+<div class="step wide">
+<div>
+<h3>Wiederherstellen</h3>
+<ol class="steps">
+<li>Installiere Chiffre auf dem neuen oder zurückgesetzten Handy und lege einen Tresor an.</li>
+<li>Öffne <em>Einstellungen → Sicherung → Aus einer Sicherung hinzufügen</em>.</li>
+<li>Wähle die Sicherungsdatei und gib das Passwort ein, mit dem sie erstellt wurde.</li>
+<li>Tippe auf <em>Hinzufügen</em>. Die Notizen aus der Sicherung kommen zu den vorhandenen dazu, nichts wird überschrieben.</li>
+</ol>
+<h3>Notfall: die Sicherung am Computer öffnen</h3>
+<p>Brauchst du deine Notizen einmal ohne Chiffre, etwa weil kein Android-Gerät zur Hand ist, öffnest du die Sicherungsdatei am Computer. Dafür gibt es im Quellcode das kleine Programm <a href="https://github.com/phone-company/chiffre/blob/main/tools/chiffre-export.py">chiffre-export.py</a>. Es braucht Python 3 und einmalig das Paket <em>cryptography</em>:</p>
+<code>pip3 install "cryptography&gt;=44"<br>python3 chiffre-export.py chiffre-sicherung.json mein-export</code>
+<p>Das Programm fragt nach dem Passwort und legt in den neuen Ordner: alle Notizen als Markdown-Datei, Bilder als JPEG, Zeichnungen als SVG und angehängte PDFs wieder als PDF-Datei. Dieser Ordner ist <strong>nicht verschlüsselt</strong>. Lösche ihn, wenn du ihn nicht mehr brauchst.</p>
+</div>
+</div>
+</section>
+
+<section id="qr">
+<h2>10. Eine Notiz per QR-Code weitergeben</h2>
+<div class="step">
+<div>
+<p>Unter <em>Erweitert</em> gibst du eine einzelne Notiz von Handy zu Handy weiter, ohne Internet und ohne Konto. Übertragen werden Titel und Text, verschlüsselt mit fünf zufälligen Wörtern.</p>
+<ol class="steps">
+<li>Öffne die Notiz, tippe auf die drei Punkte und wähle <em>Als QR-Code teilen</em>.</li>
+<li>Chiffre zeigt dir fünf zufällige Wörter. Gib sie der anderen Person getrennt vom Code weiter, am besten mündlich. Mit <em>Neu würfeln</em> bekommst du andere.</li>
+<li>Tippe auf <em>QR-Code erzeugen</em>.</li>
+</ol>
+<p>Bilder, Farbe, Ablauf und Erinnerung kommen nicht mit. Verlässt du Chiffre, schließt sich das Fenster sofort.</p>
+</div>
+<div class="figs">
+<figure><img src="assets/anleitung/22-qr-woerter.webp" width="540" height="1200" alt="Fenster Als QR-Code teilen mit fünf zufälligen Wörtern und den Knöpfen Neu würfeln und QR-Code erzeugen" loading="lazy"><figcaption>Die fünf Wörter</figcaption></figure>
+<figure><img src="assets/anleitung/23-qr-code.webp" width="540" height="1200" alt="Der fertige QR-Code mit den Knöpfen Wörter zeigen und Code kopieren" loading="lazy"><figcaption>Der QR-Code</figcaption></figure>
+</div>
+</div>
+<div class="step">
+<div>
+<h3>Eine QR-Notiz öffnen</h3>
+<ol class="steps">
+<li>Scanne den Code mit der Kamera-App des anderen Handys. Sie erkennt Text, der mit <em>CF1:</em> beginnt.</li>
+<li>Wähle <em>Teilen</em> und dann Chiffre. Oder kopiere den Text und öffne in Chiffre <em>Plus → QR-Notiz öffnen</em>.</li>
+<li>Gib die fünf Wörter ein. Chiffre hilft mit Vorschlägen, falls du dich vertippst.</li>
+<li>Tippe auf <em>Öffnen</em>. Die Notiz landet als neue Notiz in deinem Tresor.</li>
+</ol>
+<p>Auf dem anderen Handy muss Chiffre installiert sein. Ohne die richtigen Wörter lässt sich der Code nicht lesen.</p>
+</div>
+<figure><img src="assets/anleitung/24-qr-oeffnen.webp" width="540" height="1200" alt="Fenster QR-Notiz öffnen mit Feld für den Code, Eingabe der Wörter mit Vorschlag und Knopf Öffnen" loading="lazy"><figcaption>QR-Notiz öffnen</figcaption></figure>
+</div>
+<div class="panel tips">
+<h3>Ideen, was du damit machen kannst</h3>
+<ul>
+<li><strong>Ohne Treffen weitergeben:</strong> Im QR-Fenster kopiert <em>Code kopieren</em> den Code als Text, der mit <em>CF1:</em> beginnt. Den kannst du per Messenger oder E-Mail schicken. Die fünf Wörter gibst du auf einem anderen Weg weiter, etwa am Telefon, nie in derselben Nachricht.</li>
+<li><strong>Große Dateien:</strong> Bilder und PDFs passen nicht in einen QR-Code. Lade die Datei stattdessen in einen verschlüsselten Cloud-Speicher, etwa Proton Drive, und schreib den Freigabe-Link und das Passwort dafür in die Notiz. Weitergegeben wird dann nur der Weg zur Datei, geschützt durch die fünf Wörter. Wie lange der Link gilt, stellst du beim Cloud-Speicher ein.</li>
+<li><strong>Zugangsdaten:</strong> WLAN-Passwort für Gäste, der Code fürs Schließfach oder die Kundennummer für einen Anruf: alles, was nicht dauerhaft in einem Chatverlauf stehen soll.</li>
+</ul>
+<p class="after">Der Code selbst läuft nicht ab. Wer ihn und die Wörter hat, kann die Notiz jederzeit öffnen. Schickst du ihn per Messenger, stell dort am besten verschwindende Nachrichten ein.</p>
+</div>
+</section>
+
+<section id="etiketten">
+<h2>11. Etiketten verwalten</h2>
+<div class="step">
+<div>
+<p>Unter <em>Erweitert</em> findest du in <em>Einstellungen → Notizenliste</em> den Eintrag <strong>Etiketten verwalten</strong>. Dort siehst du alle Etiketten und wie viele Notizen sie tragen. Tippe auf eins:</p>
+<ul>
+<li><strong>Umbenennen</strong> ändert es in allen Notizen auf einmal, etwa aus einem Tippfehler <em>#einkaf</em> wird <em>#einkauf</em>. Gibt es den neuen Namen schon, werden beide zusammengelegt.</li>
+<li><strong>Aus allen Notizen entfernen</strong> nimmt nur das Etikett heraus. Die Notizen bleiben.</li>
+</ul>
+<p>Beides lässt sich in der Meldung danach rückgängig machen. Ein neues Etikett entsteht einfach, indem du <em>#wort</em> in eine Notiz schreibst.</p>
+</div>
+<div class="figs">
+<figure><img src="assets/anleitung/25-etiketten.webp" width="540" height="1200" alt="Fenster Etiketten verwalten mit vier Etiketten und der Zahl ihrer Notizen" loading="lazy"><figcaption>Alle Etiketten</figcaption></figure>
+<figure><img src="assets/anleitung/26-etikett-umbenennen.webp" width="540" height="1200" alt="Etikett #büro umbenennen in arbeit, darunter Aus allen Notizen entfernen" loading="lazy"><figcaption>Umbenennen oder entfernen</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="sicherheit">
+<h2>12. Sicherheit im Alltag</h2>
+<div class="panel">
+<div class="cols">
+<div>
+<h3>Das macht Chiffre für dich</h3>
+<ul>
+<li>Alles wird auf dem Handy mit AES-256 verschlüsselt, der Schlüssel entsteht aus deinem Passwort (Argon2id).</li>
+<li>Die App hat keine Internet-Berechtigung. Nichts verlässt dein Handy, außer du sicherst oder teilst selbst.</li>
+<li>Screenshots und die Vorschau in der App-Übersicht sind gesperrt. Beim Verlassen deckt Chiffre den Inhalt ab, damit beim Zurückkommen nichts aufblitzt.</li>
+<li>Benachrichtigungen verraten keinen Inhalt.</li>
+<li>Kopierter Text wird nach 30 Sekunden aus der Zwischenablage gelöscht.</li>
+</ul>
+</div>
+<div class="limits">
+<h3>Darauf achtest du selbst</h3>
+<ul>
+<li>Wähle ein starkes Passwort und schreib es auf Papier auf.</li>
+<li>Lege regelmäßig Sicherungen an.</li>
+<li>Solange Chiffre entsperrt ist, kann jeder mitlesen, der dein Handy in der Hand hat. Sperre von Hand, wenn du es weitergibst.</li>
+<li>Mit „Ohne Passwort“ (Einstellungen → Sicherheit) öffnet Chiffre ohne Abfrage. Dann schützt nur noch die Displaysperre deines Handys.</li>
+<li>Gegen Schadsoftware auf dem entsperrten Handy schützt keine App verlässlich.</li>
+</ul>
+</div>
+</div>
+<p class="after">Alle Einzelheiten stehen in der <a href="https://github.com/phone-company/chiffre/blob/main/docs/SECURITY-DESIGN.de.md">Sicherheitsbeschreibung</a>.</p>
+</div>
+</section>
+
+<section id="fragen">
+<h2>13. Häufige Fragen</h2>
+<div class="faq">
+<details><summary>Ich habe mein Passwort vergessen. Was nun?</summary>
+<p>Dann lassen sich die Notizen nicht mehr öffnen, auch nicht vom Entwickler. Das ist der Preis der Verschlüsselung. Hast du eine Sicherung und weißt deren Passwort, löschst du den Tresor (<em>Tresor löschen</em> auf dem Sperrbildschirm), legst einen neuen an und fügst die Sicherung hinzu.</p></details>
+<details><summary>Ich bekomme ein neues Handy.</summary>
+<p>Sichere auf dem alten Handy als Datei, bring die Datei auf das neue Handy, installiere dort Chiffre und füge die Sicherung unter <em>Einstellungen → Sicherung</em> hinzu. Den Fingerabdruck richtest du auf dem neuen Gerät neu ein.</p></details>
+<details><summary>Der Fingerabdruck funktioniert nicht mehr.</summary>
+<p>Entsperre mit dem Passwort. Hast du in Android neue Fingerabdrücke eingerichtet oder gelöscht, verwirft Android aus Sicherheitsgründen den Schlüssel. Schalte <em>Fingerabdruck nutzen</em> dann einmal aus und wieder ein.</p></details>
+<details><summary>Ich bekomme keine Erinnerungen.</summary>
+<p>Prüfe unter <em>Einstellungen → Benachrichtigungen</em>, ob der Hauptschalter an ist, und in den Android-Einstellungen, ob Chiffre Benachrichtigungen und Wecker zeigen darf. Manche Energiesparfunktionen verzögern Meldungen. Die Statuszeile oben unter <em>Benachrichtigungen</em> (Erweitert) zeigt, was als Nächstes geplant ist.</p></details>
+<details><summary>Kann ich Chiffre auf mehreren Geräten gleichzeitig nutzen?</summary>
+<p>Nein, es gibt keine Synchronisierung. Das ist Absicht: Chiffre hat keinen Internetzugang. Einzelne Notizen kannst du per QR-Code weitergeben.</p></details>
+<details><summary>Wo werden meine Notizen gespeichert?</summary>
+<p>Nur auf deinem Handy, im Speicher der App und verschlüsselt. Es gibt kein Konto und keine Cloud.</p></details>
+<details><summary>Wie bekomme ich Updates?</summary>
+<p>Neue Versionen erscheinen auf <a href="https://github.com/phone-company/chiffre/releases">GitHub</a>. Mit <a href="https://github.com/ImranR98/Obtainium">Obtainium</a> wirst du automatisch benachrichtigt. Deine Notizen bleiben beim Update erhalten.</p></details>
+</div>
+<p class="after">Noch eine Frage? Schreib an <a href="mailto:chiffre@tuta.com">chiffre@tuta.com</a>.</p>
+</section>
+</main>
+
+<section class="sponsor" aria-label="Unterstützung"><div class="wrap"><a href="https://tuta.com/" title="E-Mail-Sponsor: Tuta"><img src="assets/tuta-logo-monochrome.svg" alt="Tuta Logo" height="32"></a><p>E-Mail-Sponsor</p></div></section>
+<footer><div class="wrap">
+<span>Chiffre ist ein Ein-Personen-Projekt unter MIT-Lizenz.</span>
+<nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="https://github.com/phone-company/chiffre">GitHub</a></nav>
+</div></footer>
+</body>
+</html>

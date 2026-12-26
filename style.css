@@ -91,3 +91,41 @@ code { overflow-wrap: normal; word-break: normal; }
 .sponsor p { margin: 6px 0 0; font-size: 0.85rem; opacity: 0.7; }
 .sponsor .wrap { display: flex; flex-direction: column; align-items: center; }
 @media (prefers-color-scheme: dark) { .sponsor img { background: #fff; padding: 6px 12px; border-radius: 10px; box-sizing: content-box; } }
+
+/* Anleitung */
+.guide { padding: 3rem 0 0; }
+.guide h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); margin-bottom: .5rem; }
+.guide .lead { font-size: 1.15rem; color: var(--soft); max-width: 60ch; }
+.guide section { padding-top: 4rem; }
+.guide section > h2 { border-bottom: 2px solid var(--line); padding-bottom: .6rem; margin-bottom: 1.5rem; }
+.guide ul { padding-left: 1.2rem; max-width: 62ch; }
+.guide li { margin-bottom: .5rem; }
+.guide p { max-width: 62ch; }
+.toc { margin-top: 2rem; }
+.toc h2 { font-size: 1.2rem; margin-top: 0; }
+.toc ol { columns: 2; column-gap: 3rem; padding-left: 1.4rem; margin: 0; }
+.toc li { margin-bottom: .45rem; break-inside: avoid; }
+.step { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem 3rem; align-items: start; margin-bottom: 3rem; }
+.step > div { min-width: 0; }
+.step.wide { grid-template-columns: minmax(0, 1fr); }
+.step h3 { margin-top: 0; }
+.step figure, .figs figure { margin: 0; text-align: center; }
+.step figure img, .figs img { width: 15rem; max-width: 100%; height: auto; border-radius: 22px; border: 5px solid var(--night); display: block; margin: 0 auto; }
+.figs { display: flex; gap: 1rem; }
+.figs img { width: 12.5rem; }
+figcaption { font-size: .9rem; color: var(--soft); margin-top: .5rem; }
+.note { background: var(--card); border-left: 4px solid var(--warn); border-radius: 0 12px 12px 0; padding: .8rem 1rem; }
+.faq details { background: var(--card); border-radius: 16px; padding: 1rem 1.25rem; margin-bottom: .75rem; }
+.faq summary { font-weight: 700; cursor: pointer; }
+.faq details p { margin: .75rem 0 0; color: var(--soft); }
+@media (max-width: 50rem) {
+  .step { grid-template-columns: minmax(0, 1fr); }
+  .toc ol { columns: 1; }
+  .step figure img { width: 14rem; }
+  .figs { justify-content: center; }
+  .figs img { width: 100%; max-width: 13rem; }
+  .figs figure { flex: 1 1 0; min-width: 0; }
+}
+.tips { margin-bottom: 1rem; }
+.tips h3 { margin-top: 0; }
+.tips ul { max-width: none; }
