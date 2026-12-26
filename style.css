@@ -129,3 +129,8 @@ figcaption { font-size: .9rem; color: var(--soft); margin-top: .5rem; }
 .tips { margin-bottom: 1rem; }
 .tips h3 { margin-top: 0; }
 .tips ul { max-width: none; }
+.fdroid { display: flex; gap: 1.5rem; align-items: flex-start; margin: .5rem 0 1.5rem; }
+.fdroid > div { min-width: 0; }
+.fdroid img { flex: none; width: 180px; height: 180px; padding: 10px; background: #fff; border-radius: 16px; }
+.fdroid p { margin-top: 0; }
+@media (max-width: 40rem) { .fdroid { flex-direction: column; } }
